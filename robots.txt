@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /crm/
+Disallow: /open-house.html
+Disallow: /listings/sample-home/
+
+Sitemap: https://keyhouserafael.realtor/sitemap.xml
