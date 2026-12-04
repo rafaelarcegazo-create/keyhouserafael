@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rafael Arce Gazo, REALTOR® | Digital Business Card</title>
+<meta name="description" content="Rafael Arce Gazo, REALTOR® with The Arce Signature Group, brokered by United Realty Group. Las Vegas homes in English and Spanish. Tap to call, text, email or save my contact.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rafael Arce Gazo, REALTOR® | Digital Business Card">
+<meta property="og:description" content="The Arce Signature Group · United Realty Group. Tap to call, text, email or save my contact. Hablo Español.">
+<meta property="og:image" content="https://keyhouserafael.realtor/card/card-front.png">
+<meta name="theme-color" content="#00051c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:Figtree,system-ui,sans-serif;color:#e9ecf3;
+ background:radial-gradient(120% 80% at 80% 0%,#14275e 0%,#071034 45%,#00051c 85%) fixed;
+ display:flex;flex-direction:column;align-items:center;padding:32px 18px calc(32px + env(safe-area-inset-bottom))}
+.wrap{width:100%;max-width:520px}
+.flip{perspective:1400px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.inner{position:relative;width:100%;aspect-ratio:7/4;transition:transform .7s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.flip.on .inner{transform:rotateY(180deg)}
+.side{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4.6%/8%;box-shadow:0 20px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}
+.side img{width:100%;height:100%;display:block}
+.back{transform:rotateY(180deg)}
+.hint{text-align:center;font-size:13px;color:#aab3c6;margin:14px 0 26px;letter-spacing:.02em}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 14px;border-radius:14px;
+ text-decoration:none;font-weight:600;font-size:16px;color:#e9ecf3;background:rgba(255,255,255,.06);border:1px solid rgba(201,206,216,.35);transition:background .2s}
+.btn:active,.btn:hover{background:rgba(255,255,255,.12)}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn.primary{grid-column:1/-1;background:linear-gradient(160deg,#ffffff,#c9ced8 55%,#9aa3b5);color:#00051c;border:0;font-weight:700}
+.wide{grid-column:1/-1}
+footer{margin-top:28px;text-align:center;font-size:12px;color:#8e98ae;line-height:1.6}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="flip" id="card" role="button" tabindex="0" aria-label="Business card. Tap to see the other side.">
+    <div class="inner">
+      <div class="side"><img src="card-front.png" alt="Rafael Arce Gazo, REALTOR®, The Arce Signature Group, brokered by United Realty Group. Phone (702) 335-4952, email rafaelarcegazo@gmail.com, www.keyhouserafael.realtor. Hablo Español."></div>
+      <div class="side back"><img src="card-back.png" alt="The Arce Signature Group, brokered by United Realty Group."></div>
+    </div>
+  </div>
+  <p class="hint">Tap the card to flip it · Toca la tarjeta para voltearla</p>
+
+  <div class="actions">
+    <a class="btn primary" href="Rafael-Arce-Gazo.vcf" download>
+      <svg viewBox="0 0 24 24"><path d="M15 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-9 9c0-2.2 2.7-4 6-4s6 1.8 6 4v1H6zM19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"/></svg>
+      Save my contact
+    </a>
+    <a class="btn" href="tel:+17023354952">
+      <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      Call
+    </a>
+    <a class="btn" href="sms:+17023354952">
+      <svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM7 9h10v2H7zm6 5H7v-2h6zm4-6H7V6h10z"/></svg>
+      Text
+    </a>
+    <a class="btn wide" href="mailto:rafaelarcegazo@gmail.com">
+      <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+      rafaelarcegazo@gmail.com
+    </a>
+    <a class="btn wide" href="https://www.keyhouserafael.realtor/">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zM16.3 14a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4z"/></svg>
+      www.keyhouserafael.realtor
+    </a>
+  </div>
+
+  <footer>
+    Rafael Arce Gazo, REALTOR® · Lic# S.0195953<br>
+    The Arce Signature Group · Brokered by United Realty Group<br>
+    Hablo Español
+  </footer>
+</main>
+<script>
+const c=document.getElementById('card');
+const t=()=>c.classList.toggle('on');
+c.addEventListener('click',t);
+c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});
+</script>
+</body>
+</html>
