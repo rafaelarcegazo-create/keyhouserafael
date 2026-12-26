@@ -1,4 +1,4 @@
-# Rafael Arce Gazo, REALTOR® website
+# The Arce Signature Group website (Rafael Arce Gazo, REALTOR®)
 
 A one-page bilingual (English / Spanish) website. It is plain HTML with no paid services, so it can be hosted for free.
 
@@ -6,6 +6,9 @@ A one-page bilingual (English / Spanish) website. It is plain HTML with no paid 
 - `index.html`: the whole site (text, styles, and the English/Spanish switch)
 - `img/rafael-portrait.jpg`, `img/rafael-wide.jpg`: headshots
 - `img/united-realty-group.png`: brokerage logo
+- `img/logo-silver.png` (for dark backgrounds), `img/logo-navy.png` (for light backgrounds), `img/favicon.png`, `img/mark-180.png`: The Arce Signature Group logo and icons
+- `img/team-walk.jpg`, `img/partner-walk.jpg`: team photos
+- `media/arce-signature-group.mp4`: team video in the hero (muted, compressed)
 - `img/rafael-seated.jpg`: About section portrait
 - `media/*.mp4` and `*-poster.jpg`: the two short videos (muted, compressed for the web) and their still frames
 - `leads-config.js`: the link to your Lead CRM
