@@ -57,7 +57,7 @@ Visitors then see your live open times and book directly. Google sends the confi
   2. Put the photos in that folder (e.g. `photos/01.jpg`) and, if you have one, the video.
   3. Open its `index.html`, edit the `LISTING` block near the bottom (price, address, beds, baths, description in English and Spanish, photos, MLS number), and set `sample: false`.
   4. Update the `<title>` and `og:` lines at the top so the link looks right when shared.
-  5. The page is then live at `keyhouserafael.realtor/listings/1234-desert-rose-ave/`.
+  5. The page is then live at `arcesignaturegroup.com/listings/1234-desert-rose-ave/`.
 - Showing requests open the visitor's email app addressed to rafaelarcegazo@gmail.com (free, like the contact form).
 - Check with United Realty Group and the MLS rules before publishing listing photos and details.
 
