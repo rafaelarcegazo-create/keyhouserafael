@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Rafael Arce Gazo, REALTOR®</title>
+<title>The Arce Signature Group | Rafael Arce Gazo, REALTOR®</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Rafael Arce Gazo, REALTOR® with United Realty Group. Buying, selling and investing in Las Vegas homes, in English and Spanish.">
+<meta name="description" content="The Arce Signature Group: Rafael Arce Gazo, REALTOR®, and Meliza Garcia Segura with United Realty Group. Buying, selling and investing in Las Vegas homes, in English and Spanish.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rafael Arce Gazo, REALTOR® | Las Vegas homes in English and Spanish">
+<meta property="og:title" content="The Arce Signature Group | Las Vegas homes in English and Spanish">
 <meta property="og:description" content="Buy, sell or invest in the Las Vegas valley with Rafael Arce Gazo, REALTOR® with United Realty Group. Se habla español.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2322201d'/%3E%3Cpath d='M32 14 10 31v4l22-16 22 16v-4z' fill='%23b08d5b'/%3E%3Cpath d='M18 35h28v16H18z' fill='%23f6f4f0'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Rafael Arce Gazo, REALTOR®","telephone":"+1-702-335-4952","email":"rafaelarcegazo@gmail.com","knowsLanguage":["en","es"],"areaServed":["Las Vegas","Henderson","North Las Vegas","Summerlin","Spring Valley","Enterprise"],"address":{"@type":"PostalAddress","addressLocality":"Las Vegas","addressRegion":"NV","addressCountry":"US"},"parentOrganization":{"@type":"RealEstateOrganization","name":"United Realty Group"},"identifier":"Nevada license S.0195953"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"The Arce Signature Group","employee":[{"@type":"Person","name":"Rafael Arce Gazo","jobTitle":"REALTOR®","identifier":"Nevada license S.0195953"},{"@type":"Person","name":"Meliza Garcia Segura","identifier":"Nevada license S.0206349"}],"telephone":"+1-702-335-4952","email":"rafaelarcegazo@gmail.com","knowsLanguage":["en","es"],"areaServed":["Las Vegas","Henderson","North Las Vegas","Summerlin","Spring Valley","Enterprise"],"address":{"@type":"PostalAddress","addressLocality":"Las Vegas","addressRegion":"NV","addressCountry":"US"},"parentOrganization":{"@type":"RealEstateOrganization","name":"United Realty Group"},"identifier":"Nevada license S.0195953"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600;700&display=swap">
@@ -83,7 +83,15 @@ a{color:inherit}
 
 /* Hero */
 .hero{background:var(--white)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;grid-template-areas:"copy media" "team media" "search media";column-gap:clamp(28px,5vw,72px);row-gap:24px;align-items:center;align-content:center;padding-block:clamp(40px,6vw,80px)}
+.hero-copy{grid-area:copy}.hero-team{grid-area:team}.hero .search{grid-area:search}.hero-media{grid-area:media}
+.hero-team{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;max-width:640px;border-left:2px solid var(--bronze);padding-left:18px}
+.hero-team > div:not(.hero-team-actions){display:grid;gap:2px}
+.hero-team b{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.2}
+.hero-team span{font-size:14px;color:var(--stone)}
+.hero-team p{grid-column:1/-1;font-size:15px}
+.hero-team-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.hero-team-actions .btn{padding:11px 18px}
 .hero-copy{display:grid;gap:22px;min-width:0}
 .hero h1{font-size:clamp(44px,6.4vw,92px);padding-left:.04em}
 .hero h1 em{font-style:italic;color:var(--bronze)}
@@ -105,11 +113,20 @@ a{color:inherit}
 
 .hero-media{position:relative;justify-self:end;width:min(100%,460px)}
 .hero-media .frame{border-radius:10px;overflow:hidden;aspect-ratio:4/5;max-width:100%;background:var(--sand)}
-.hero-media video{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.hero-media video,.hero-media .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block}
+/* Team photo melts softly into the white hero on every side */
+.hero-media .frame.soft{background:none;border-radius:0;aspect-ratio:3/4;overflow:visible}
+.hero-media .frame.soft img{object-position:62% 30%;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 80%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 80%,transparent 100%);mask-composite:intersect}
+.hero-media .frame.soft + .agent-chip{bottom:6%}
 .agent-chip{position:absolute;left:-28px;bottom:28px;display:flex;align-items:center;gap:12px;background:var(--white);border-radius:999px;padding:8px 18px 8px 8px;box-shadow:0 14px 34px rgba(34,32,29,.16);font-size:14px;line-height:1.3}
 .agent-chip img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 12%}
 .agent-chip b{display:block;font-size:15px}
-@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-media{justify-self:center;width:min(100%,420px)}.agent-chip{left:12px}}
+@media (max-width:1060px){.hero .wrap{grid-template-columns:1.1fr .9fr;grid-template-areas:"copy media" "team media" "search search"}.hero-team{grid-template-columns:1fr}.hero h1{font-size:clamp(40px,6.4vw,72px)}.agent-chip{display:none}}
+@media (max-width:640px){.hero .wrap{grid-template-columns:1fr 1fr;grid-template-areas:"copy copy" "media team" "search search";column-gap:12px}
+  .hero-media{justify-self:stretch;width:100%}.hero-team{border-left:0;padding-left:0;gap:12px;align-self:center}.hero-team b{font-size:18px}.hero-team span{font-size:13px}.hero-team p{font-size:13.5px}
+  .hero-team-actions{flex-direction:column}.hero-team-actions .btn{padding:10px 12px;font-size:14px}}
 
 /* Trust bar */
 .trust{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -204,6 +221,9 @@ section.block > .wrap{transform-origin:50% 0;will-change:transform,opacity}
 .agent-photo img,.agent-photo .mini{width:100%;height:100%;border-radius:8px;overflow:hidden;background:var(--sand);min-height:0}
 .agent-photo img{object-fit:cover;object-position:50% 8%;display:block}
 .agent-photo .mini video{width:100%;height:100%;object-fit:cover;display:block}
+.team-photo{grid-template-rows:1fr 1fr;aspect-ratio:5/5.4}
+.team-photo > img:first-child{grid-row:1/3;object-position:60% 30%}
+.foot-logo{width:220px;height:auto;display:block}
 .agent-copy{display:grid;gap:18px;min-width:0}
 .agent-copy p{color:var(--ink-2)}
 .facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:8px}
@@ -326,18 +346,27 @@ fieldset .legend{width:100%}
   .callbar .btn{padding:12px}
   .site-foot{padding-bottom:76px}
 }
+
+/* Team logo in the header */
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:52px;width:auto;display:block}
+.brand small{border-left:1px solid var(--line);padding-left:14px;line-height:1.45;white-space:nowrap}
+.nav a,.top .btn{white-space:nowrap}
+@media (max-width:1240px){.nav{gap:18px;font-size:14.5px}}
+@media (max-width:1180px){.nav{display:none}.top-actions{margin-left:auto}}
+@media (max-width:560px){.brand img{height:42px}}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><b>Rafael Arce Gazo</b><small>REALTOR® | United Realty Group</small></a>
+    <a class="brand" href="#top"><img src="img/logo-navy.png" alt="The Arce Signature Group" width="1000" height="388"><small>United Realty Group</small></a>
     <nav class="nav" aria-label="Main">
       <a href="#listings" data-i18n="nav.listings">Listings</a>
       <a href="#areas" data-i18n="nav.areas">Areas</a>
       <a href="#services" data-i18n="nav.services">Buy, sell, invest</a>
-      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#about" data-i18n="nav.about">Our team</a>
       <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
       <a href="#book" data-i18n="nav.book">Book a time</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -356,10 +385,17 @@ fieldset .legend{width:100%}
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <p class="muted" data-i18n="hero.kicker">Your Realtor in Las Vegas</p>
+        <p class="muted" data-i18n="hero.kicker">The Arce Signature Group · Las Vegas</p>
         <h1 class="display" data-i18n-html="hero.h">Find the home <em>that fits</em> your life.</h1>
         <p class="lede" data-i18n="hero.lead">Buy, sell or invest in the Las Vegas valley with a Realtor who explains every step, in English or Spanish.</p>
-        <form class="search" id="search-form" role="search">
+      </div>
+      <div class="hero-team">
+        <div><b>Rafael Arce Gazo</b><span>REALTOR® · Lic# S.0195953</span></div>
+        <div><b>Meliza Garcia Segura</b><span>Lic# S.0206349</span></div>
+        <p class="muted" data-i18n="hero.team">The Arce Signature Group with United Realty Group. Se habla español.</p>
+        <div class="hero-team-actions"><a class="btn btn-dark" href="tel:+17023354952">(702) 335-4952</a><a class="btn btn-line" href="#about" data-i18n="hero.meet">Meet the team</a></div>
+      </div>
+      <form class="search" id="search-form" role="search">
           <div class="tabs" role="tablist" aria-label="What would you like to do?">
             <button type="button" role="tab" id="t-buy" aria-selected="true" data-goal="buy" data-i18n="tab.buy">Buy</button>
             <button type="button" role="tab" id="t-sell" aria-selected="false" data-goal="sell" data-i18n="tab.sell">Sell</button>
@@ -381,9 +417,8 @@ fieldset .legend{width:100%}
           </div>
           <p class="search-note" data-i18n="s.note">Tell me what you want and I'll send you matching homes, including ones not yet online.</p>
         </form>
-      </div>
       <div class="hero-media">
-        <div class="frame"><video class="vid" src="media/rafael-home-tour.mp4" poster="media/rafael-home-tour-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Rafael walking through a home and opening the patio door"></video></div>
+        <div class="frame soft"><img src="img/team-walk.jpg" alt="Rafael Arce Gazo and Meliza Garcia Segura of The Arce Signature Group walking under palm trees in Las Vegas" width="1100" height="1649" fetchpriority="high"></div>
         <div class="agent-chip"><img src="img/rafael-seated.jpg" alt="" width="561" height="1379"><span><b>Rafael Arce Gazo</b><span class="stars" aria-label="5 star reviews">★★★★★</span></span></div>
       </div>
     </div>
@@ -470,18 +505,22 @@ fieldset .legend{width:100%}
 
   <section class="block white" id="about">
     <div class="wrap agent">
-      <div class="agent-photo">
-        <img src="img/rafael-seated.jpg" alt="Rafael Arce Gazo in a blue suit, seated" width="561" height="1379">
+      <div class="agent-photo team-photo">
+        <img src="img/team-walk.jpg" alt="Rafael Arce Gazo and Meliza Garcia Segura walking under palm trees in Las Vegas" width="1100" height="1649" loading="lazy">
+        <img src="img/partner-walk.jpg" alt="Meliza Garcia Segura walking outdoors" width="1100" height="1650" loading="lazy" style="object-position:50% 20%">
         <div class="mini"><video class="vid" src="media/rafael-office.mp4" poster="media/rafael-office-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Rafael reviewing documents at a desk"></video></div>
       </div>
       <div class="agent-copy">
-        <p class="muted" data-i18n="about.eyebrow">Meet your agent</p>
-        <h2 class="h2">Rafael Arce Gazo</h2>
+        <p class="muted" data-i18n="about.eyebrow">Meet the team</p>
+        <h2 class="h2">The Arce Signature Group</h2>
+        <p data-i18n="about.p0">Rafael Arce Gazo, REALTOR®, and Meliza Garcia Segura work together as The Arce Signature Group with United Realty Group. More hands on your move, the same personal attention.</p>
         <p data-i18n="about.p1">Buying or selling a home is one of the biggest decisions you will make. My job is to make it clear: what a fair price looks like, what each document means, and what happens next.</p>
-        <p data-i18n="about.p2">I work with first-time buyers, growing families, investors, and homeowners ready for their next move across Las Vegas, Henderson, and North Las Vegas. Whether we talk in English or Spanish, you will always know where your deal stands.</p>
+        <p data-i18n="about.p2">We work with first-time buyers, growing families, investors, and homeowners ready for their next move across Las Vegas, Henderson, and North Las Vegas. Whether we talk in English or Spanish, you will always know where your deal stands.</p>
         <div class="facts">
           <div><span data-i18n="f.lang">Languages</span><b data-i18n="f.langv">English, Español</b></div>
-          <div><span data-i18n="f.lic">License</span><b>S.0195953</b></div>
+          <div><span>Rafael Arce Gazo, REALTOR®</span><b>Lic# S.0195953</b></div>
+          <div><span>Meliza Garcia Segura</span><b>Lic# S.0206349</b></div>
+          <div><span data-i18n="f.team">Team</span><b>The Arce Signature Group</b></div>
           <div><span data-i18n="f.broker">Brokerage</span><b>United Realty Group</b></div>
           <div><span data-i18n="f.motto">Motto</span><b data-i18n="f.mottov">Your goal, my commitment</b></div>
         </div>
@@ -592,7 +631,8 @@ fieldset .legend{width:100%}
   <div class="wrap">
     <div class="foot-cols">
       <div class="foot-brand">
-        <b>Rafael Arce Gazo</b>
+        <img class="foot-logo" src="img/logo-navy.png" alt="The Arce Signature Group" width="1000" height="388" loading="lazy">
+        <p>Rafael Arce Gazo, REALTOR® · Lic# S.0195953<br>Meliza Garcia Segura · Lic# S.0206349</p>
         <p data-i18n="ft.about">REALTOR® serving the Las Vegas valley in English and Spanish.</p>
       </div>
       <div>
@@ -609,7 +649,7 @@ fieldset .legend{width:100%}
       </div>
     </div>
     <div class="legal">
-      <span>© 2026 Rafael Arce Gazo, REALTOR®. <span data-i18n="ft.broker">Brokered by United Realty Group, Nevada.</span></span>
+      <span>© 2026 The Arce Signature Group · Rafael Arce Gazo, REALTOR®. <span data-i18n="ft.broker">Brokered by United Realty Group, Nevada.</span></span>
       <a href="privacy.html" data-i18n="ft.privacy" style="color:inherit">Privacy notice</a>
       <span class="eho"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 18 20 5l16 13M8 15v20h24V15"/><path d="M14 22h12M14 28h12"/></svg><span data-i18n="ft.eho">Equal Housing Opportunity</span></span>
     </div>
@@ -625,10 +665,10 @@ fieldset .legend{width:100%}
 <script>
 const T = {
   es: {
-    "nav.listings":"Propiedades","nav.areas":"Zonas","nav.services":"Comprar, vender, invertir","nav.about":"Sobre mí","nav.reviews":"Reseñas","nav.contact":"Contacto",
-    "hero.kicker":"Tu Realtor en Las Vegas",
+    "nav.listings":"Propiedades","nav.areas":"Zonas","nav.services":"Comprar, vender, invertir","nav.about":"El equipo","nav.reviews":"Reseñas","nav.contact":"Contacto",
+    "hero.kicker":"The Arce Signature Group · Las Vegas",
     "hero.h":"Encuentra la casa <em>que va</em> con tu vida.",
-    "hero.lead":"Compra, vende o invierte en el valle de Las Vegas con un Realtor que te explica cada paso, en español o en inglés.",
+    "hero.team":"The Arce Signature Group con United Realty Group. English spoken too.","hero.meet":"Conoce al equipo","hero.lead":"Compra, vende o invierte en el valle de Las Vegas con un Realtor que te explica cada paso, en español o en inglés.",
     "tab.buy":"Comprar","tab.sell":"Vender","tab.invest":"Invertir",
     "s.where":"Dónde","s.whereph":"Ciudad, vecindario o código postal","s.price":"Precio","s.any":"Cualquier precio","s.go":"Buscar casas",
     "s.note":"Dime qué buscas y te envío casas que coincidan, incluso las que aún no están en internet.",
@@ -652,9 +692,9 @@ const T = {
     "inv.s2":"Haz los números.","inv.s2d":"Renta esperada, HOA, impuestos y seguro antes de ofertar.",
     "inv.s3":"Encuentra la propiedad correcta.","inv.s3d":"Casas unifamiliares, condominios y multifamiliares pequeños.",
     "inv.s4":"Compra con un plan.","inv.s4d":"Cierra conociendo tus costos y tus próximos pasos.","inv.cta":"Hablar de inversión",
-    "about.eyebrow":"Conoce a tu agente",
+    "about.eyebrow":"Conoce al equipo","about.p0":"Rafael Arce Gazo, REALTOR®, y Meliza Garcia Segura trabajan juntos como The Arce Signature Group con United Realty Group. Más manos para tu mudanza, la misma atención personal.","f.team":"Equipo",
     "about.p1":"Comprar o vender una casa es una de las decisiones más importantes de tu vida. Mi trabajo es hacerlo claro: cuál es un precio justo, qué significa cada documento y qué sigue después.",
-    "about.p2":"Trabajo con compradores primerizos, familias que crecen, inversionistas y propietarios listos para su próximo paso en Las Vegas, Henderson y North Las Vegas. Hablemos en español o en inglés, siempre sabrás cómo va tu transacción.",
+    "about.p2":"Trabajamos con compradores primerizos, familias que crecen, inversionistas y propietarios listos para su próximo paso en Las Vegas, Henderson y North Las Vegas. Hablemos en español o en inglés, siempre sabrás cómo va tu transacción.",
     "f.lang":"Idiomas","f.langv":"Español, English","f.lic":"Licencia","f.broker":"Corretaje","f.motto":"Lema","f.mottov":"Tu meta, mi compromiso",
     "about.cta":"Trabajar con Rafael","md.pause":"Pausar videos","md.play":"Reproducir videos",
     "rev.h":"La confianza de mis clientes","rev.p":"Historias reales de familias que he ayudado a comprar y vender.","rev.five":"Reseñas de cinco estrellas","rev.on":"de clientes en Google","rev.src":"Reseña de Google",

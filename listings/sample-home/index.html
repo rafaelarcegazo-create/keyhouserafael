@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- EDIT: change the title, description and og: lines to the real address and price. -->
-<title>Sample listing | Rafael Arce Gazo, REALTOR®</title>
+<title>Sample listing | The Arce Signature Group</title>
 <meta name="description" content="Home for sale in Las Vegas, NV, listed by Rafael Arce Gazo, REALTOR® with United Realty Group. Photos, video tour, details and showings.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
@@ -187,13 +187,22 @@ dialog.lb::backdrop{background:rgba(0,0,0,.6)}
   .callbar .btn{padding:12px}
   .site-foot{padding-bottom:76px}
 }
+
+/* Team logo in the header */
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:52px;width:auto;display:block}
+.brand small{border-left:1px solid var(--line);padding-left:14px;line-height:1.45;white-space:nowrap}
+.nav a,.top .btn{white-space:nowrap}
+@media (max-width:1240px){.nav{gap:18px;font-size:14.5px}}
+@media (max-width:1180px){.nav{display:none}.top-actions{margin-left:auto}}
+@media (max-width:560px){.brand img{height:42px}}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../../"><b>Rafael Arce Gazo</b><small>REALTOR® | United Realty Group</small></a>
+    <a class="brand" href="../../"><img src="../../img/logo-navy.png" alt="The Arce Signature Group" width="1000" height="388"><small>United Realty Group</small></a>
     <nav class="nav" aria-label="Listing">
       <a href="#overview" data-i18n="nav.overview">Overview</a>
       <a href="#video" data-i18n="nav.video">Video tour</a>
