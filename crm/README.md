@@ -33,8 +33,8 @@ A free system to capture every lead, follow up with every person on time, and st
 **Helps you reach more people**
 - Ready-to-use email and text templates in English and Spanish: first text, check-in, new listings, home value, past client, referral request. Edit them on the **Templates** tab.
 - **Email campaigns**: send a template to a group (for example all Spanish-speaking buyers, or all past clients) in one click. Only people who are allowed to receive it are included.
-- **Open house sign-in**: open `https://keyhouserafael.realtor/open-house.html?property=123 Main St` on a tablet. Each visitor signs in and the form clears for the next person.
-- **Track your marketing links**: add `?utm_source=` to links you post, for example `https://keyhouserafael.realtor/?utm_source=instagram` in your Instagram bio or `?utm_source=flyer` on a QR code. Leads from that link show up as "Website (instagram)".
+- **Open house sign-in**: open `https://arcesignaturegroup.com/open-house.html?property=123 Main St` on a tablet. Each visitor signs in and the form clears for the next person.
+- **Track your marketing links**: add `?utm_source=` to links you post, for example `https://arcesignaturegroup.com/?utm_source=instagram` in your Instagram bio or `?utm_source=flyer` on a QR code. Leads from that link show up as "Website (instagram)".
 
 ## Set it up (about 20 minutes, one time)
 
